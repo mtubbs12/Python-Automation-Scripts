@@ -15,3 +15,10 @@ An automated file-sorting utility that scans a target directory (defaulting to `
 - **Use Case:** Quickly clearing cluttered user workstations or shared drop folders while maintaining a clean directory structure.
 - **Safety Features:** Includes a `DRY_RUN` preview mode and automatic filename collision protection (`_1`, `_2`, etc.) to prevent overwriting existing files.
 - **How to Run:** `python folder_organizer.py`
+
+## 3. System Health Snapshot (`system_health.py`)
+A lightweight IT diagnostic script that collects key system metrics—OS version, hostname, local IP, uptime, CPU, RAM, and primary disk usage—displays a clean console summary, and exports a timestamped `.txt` report.
+
+- **Use Case:** Rapidly capturing baseline workstation health to attach to helpdesk tickets or diagnose sluggish endpoints.
+- **Dependencies:** `psutil` (`pip install psutil`)
+- **How to Run:** `python system_health.py`
