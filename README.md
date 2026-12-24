@@ -8,3 +8,10 @@ A lightweight, zero-dependency monitoring tool that pings a target host at a set
 - **How to Run:** `python network_logger.py`
 - **Output:** Generates `network_log.csv` with `Timestamp`, `Target`, `Status`, and `Latency_ms`.
 - **Cross-Platform:** Automatically adjusts `ping` flags for Windows (`-n`) and Linux/macOS (`-c`).
+
+## 2. Downloads Folder Organizer (`folder_organizer.py`)
+An automated file-sorting utility that scans a target directory (defaulting to `Downloads`) and organizes loose files into categorized subfolders by extension.
+
+- **Use Case:** Quickly clearing cluttered user workstations or shared drop folders while maintaining a clean directory structure.
+- **Safety Features:** Includes a `DRY_RUN` preview mode and automatic filename collision protection (`_1`, `_2`, etc.) to prevent overwriting existing files.
+- **How to Run:** `python folder_organizer.py`
