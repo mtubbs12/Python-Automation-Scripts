@@ -22,3 +22,10 @@ A lightweight IT diagnostic script that collects key system metrics—OS version
 - **Use Case:** Rapidly capturing baseline workstation health to attach to helpdesk tickets or diagnose sluggish endpoints.
 - **Dependencies:** `psutil` (`pip install psutil`)
 - **How to Run:** `python system_health.py`
+
+## 4. Log File Error Parser (`log_parser.py`)
+A regex-based log triage script that scans `.log` or `.txt` files for critical keywords (`ERROR`, `CRITICAL`, `FAILED`, `WARNING`), tallies counts by severity, extracts matching entries with line numbers, and exports a timestamped summary report.
+
+- **Use Case:** Rapidly isolating root-cause errors in verbose system or application logs during helpdesk and sysadmin troubleshooting.
+- **Built-in Demo:** Automatically generates `sample_system.log` on first run if no source file is present.
+- **How to Run:** `python log_parser.py`
