@@ -35,3 +35,9 @@ A lightweight security utility that generates cryptographically secure random pa
 
 - **Use Case:** Promoting strong password hygiene and quick security auditing during user onboarding or helpdesk support.
 - **How to Run:** `python password_tool.py`
+
+## 6. Local Network Port Scanner (`port_scanner.py`)
+A multi-threaded TCP port scanner that checks common IT and sysadmin service ports (`21`, `22`, `23`, `25`, `53`, `80`, `110`, `135`, `139`, `143`, `443`, `445`, `3389`, `8080`) on a target IP or hostname.
+
+- **Use Case:** Rapidly verifying open services, firewall rules, and network connectivity on local hosts.
+- **How to Run:** `python port_scanner.py`
