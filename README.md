@@ -29,3 +29,9 @@ A regex-based log triage script that scans `.log` or `.txt` files for critical k
 - **Use Case:** Rapidly isolating root-cause errors in verbose system or application logs during helpdesk and sysadmin troubleshooting.
 - **Built-in Demo:** Automatically generates `sample_system.log` on first run if no source file is present.
 - **How to Run:** `python log_parser.py`
+
+## 5. Password Generator & Strength Checker (`password_tool.py`)
+A lightweight security utility that generates cryptographically secure random passwords using Python's `secrets` module or evaluates existing passwords against common complexity standards without storing input.
+
+- **Use Case:** Promoting strong password hygiene and quick security auditing during user onboarding or helpdesk support.
+- **How to Run:** `python password_tool.py`
