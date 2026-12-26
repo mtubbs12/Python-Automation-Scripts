@@ -41,3 +41,10 @@ A multi-threaded TCP port scanner that checks common IT and sysadmin service por
 
 - **Use Case:** Rapidly verifying open services, firewall rules, and network connectivity on local hosts.
 - **How to Run:** `python port_scanner.py`
+
+## 7. Automated Backup & Integrity Checker (`backup_checker.py`)
+A backup utility that compresses a target directory into a timestamped `.zip` archive and verifies every archived file against its original **SHA-256 checksum**.
+
+- **Use Case:** Ensuring critical configuration files and documentation are backed up cleanly without silent data corruption.
+- **Built-in Demo:** Automatically creates `backup_demo_source/` on first run if no source directory is present.
+- **How to Run:** `python backup_checker.py`
